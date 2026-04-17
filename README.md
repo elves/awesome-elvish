@@ -34,13 +34,14 @@ A curated list of awesome Elvish packages, modules, and tools that support Elvis
 | ------ | ------ |
 | [Emacs](https://www.gnu.org/software/emacs/) | [elvish-mode](https://github.com/ALSchwalm/elvish-mode) |
 | [Vim](http://www.vim.org/) | [elvish.vim](https://github.com/dmix/elvish.vim) |
-| [Atom](https://atom.io/) | [language-elvish](https://atom.io/packages/language-elvish) |
+| [Atom](https://atom.io/) | [language-elvish](https://github.com/iwoloschin/language-elvish) |
 | [Kakoune](http://kakoune.org/) | Builtin support; [kak-lsp](https://github.com/kak-lsp/kak-lsp) also has builtin LSP configuration for Elvish |
 | [VSCode](https://code.visualstudio.com/) | [official extension](https://marketplace.visualstudio.com/items?itemName=elves.elvish) |
 | [Sublime Text 3](https://www.sublimetext.com) | [elvish_syntax_for_sublime](https://github.com/href/elvish_syntax_for_sublime) |
 | [PyCharm](https://www.jetbrains.com/pycharm) | [elvish-lang-plugin](https://github.com/sblundy/elvish-lang-plugin) |
 | [Micro](https://github.com/zyedidia/micro) | [elvish-micro-syntax](https://github.com/kolbycrouch/elvish-micro-syntax) |
 | [Helix](https://github.com/helix-editor/helix) | Builtin support, including integration with `elvish -lsp` |
+| [Pulsar](https://pulsar-edit.dev) | [language-elvish](https://packages.pulsar-edit.dev/packages/language-elvish) |
 
 ## General Tools With Built-in Support for Elvish
 
