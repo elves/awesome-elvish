@@ -112,3 +112,4 @@ A curated list of awesome Elvish packages, modules, and tools that support Elvis
 | 📄 [darcy-shen/oh-my-elvish](https://github.com/darcy-shen/oh-my-elvish) | User-friendly, productive and cross-platform elvish configuration. |
 | 🛠 [elvish.nix](https://github.com/tesujimath/elvish.nix) | Nix support for Elvish packages, a multi-user-friendly alternative to `epm`. |
 | 📦 [velvet](https://github.com/giancosta86/velvet) | Smooth, functional testing in the Elvish shell. |
+| 🛠 [aurora-github](https://github.com/giancosta86/aurora-github)| Elegant CI/CD for Github Actions. |
